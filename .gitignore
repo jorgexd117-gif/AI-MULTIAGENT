@@ -53,3 +53,13 @@ logs/
 
 # LangGraph
 .langgraph/
+
+# Frontend
+node_modules/
+ui/node_modules/
+ui/dist/
+*.tsbuildinfo
+
+# Local runtime data
+data/*.db
+data/ollama_chat_latest_resp.json
